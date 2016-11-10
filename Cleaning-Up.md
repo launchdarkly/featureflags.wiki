@@ -1,4 +1,4 @@
-# 4. Cleanup
+# Avoiding Technical Debt
 #### Cleaning Code Patterns & Avoiding Technical Debt
 Increased technical debt is a common objection to implementing feature flags. Here’s our suggested approach for avoiding crufty if/then branches you’ll have to clean up later.
 
