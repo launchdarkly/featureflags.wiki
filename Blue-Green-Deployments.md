@@ -15,7 +15,7 @@ With this blue/green deployment methodology, we are placing the burden of risk m
 
 To get more refined release granularity, you can complement your blue/green deployment with [feature flags](http://blog.launchdarkly.com/feature-flag-driven-development/). These flags are conditionals (if/else statements) that compartmentalize code at the ‘feature level’, meaning you can control the display of particular features instead of relying on separate application versions.
 
-![bluegreen](https://launchdarkly.com/images/guide/bluegreen.jpg "blue-green deployment")
+![bluegreenff](https://launchdarkly.com/images/guide/bluegreenfeatureflags.jpg "blue-green feature flags")
 
 Using feature flags, you could still manage your traffic with a load balancer with the added benefit of gradually rolling out new features to your users. For example, you could switch from green to blue with the feature flag turned “off” in blue. Then, once traffic was flowing to blue, you can turn on the feature flag and gradually release the feature to 1%, 5%, 20%… of your users until you were satisfied with the performance and feedback.
 
