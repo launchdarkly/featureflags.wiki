@@ -2,7 +2,7 @@
  1. [Introduction](https://github.com/launchdarkly/featureflags/wiki/Introduction)
  2. [Uses](https://github.com/launchdarkly/featureflags/wiki/Uses)
  3. [Getting Started](https://github.com/launchdarkly/featureflags/wiki/Getting-Started)
- 4. [Cleaning Up] (https://github.com/launchdarkly/featureflags/wiki/Cleaning-Up)
+ 4. [Cleaning Up](https://github.com/launchdarkly/featureflags/wiki/Cleaning-Up)
  5. [Best Practices](https://github.com/launchdarkly/featureflags/wiki/Best-Practices)
  6. [Flags vs Branching](https://github.com/launchdarkly/featureflags/wiki/Flags-vs.-Branching)
  7. [Blue-Green Deployments](https://github.com/launchdarkly/featureflags/wiki/Blue-Green-Deployments)
